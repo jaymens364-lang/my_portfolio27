@@ -1,7 +1,7 @@
 export const profile ={
     name:" Knight Nda-Ahale Mensah Junior",
     kicker : "Student of KNUST, Kumasi",
-    intro: "A Computer Science  student who bulids websites, softwares, creates motion graphix and higly skilled in Cybersecurity",
+    intro: "A Computer Science  student who bulids websites, softwares, creates motion graphix and highly skilled in Cybersecurity",
     portrait: "/portrait.jpeg",
     email: "jaymens364@gmail.com",
     github: "https://github.com/jaymens364-lang",
@@ -62,18 +62,18 @@ export const projects = [
 export const skillGroups=[
   { 
     title: "Languages", items: [
-    "HTML", "CSS","Javasript", "typescript", "C++", "Java", "Python"
+    "HTML", "CSS","Javasript", "typescript", "C++", "Java", "Python", "Supabase"
 ] },
   { 
     title: "Tools", items: 
     [
-      "VS Code", "Node.js", "Git", "GitHub", "Vite", "Figma", "linux(Ubuntu, Kali)", "Claude", "Codex", "ChatGPT", "CLion", "IntelliJ"
+      "VS Code", "Node.js", "Git", "GitHub", "Vite", "Figma", "linux(Ubuntu, Kali)", "Claude", "Codex", "ChatGPT", "CLion", "IntelliJ","Sixth"
 
     ] 
   },
   { 
     title: "Working style", items: 
-    ["Problem solving", "Teamwork", "Fast learner"
+    ["Problem solving", "Teamwork", "Fast learner", "Team player", "Reliable", "Organised", "Clear communicator", "Detailed oriented ", "Security minded"
 
     ] 
   },
